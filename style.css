@@ -1,0 +1,124 @@
+*{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+body{
+    margin: 0;
+    background-color: white;
+    border: 0;
+    padding: 0;
+}
+#container{
+    max-width: 1000px;
+    background-color: rgba(247, 191, 200, 0.788);
+    margin: 0px auto;
+    border: 0;
+}
+.dev-photo{
+    margin: 10px;
+    height: 100px;
+    width: 100px;
+    float: left;
+}
+#header-bio{
+    float: left;
+}
+#header-text p a{
+   color: purple;
+   text-decoration: none;
+   font-weight: bold;
+}
+#header-text p a:hover{
+   color: blue;
+   text-decoration: underline;
+   font-weight: bold;
+   cursor: pointer;
+}
+#header-text{
+   float: right;
+   margin-right: 10px;
+}
+.clear{
+    clear: both;
+}
+.divider hr{
+    border: 2px black solid;
+    border-bottom: none;
+}
+#div-left{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: bolder;
+    font-style: italic;
+    float: left;
+    width:30%
+}
+#div-right{
+    width:70%;
+    float: right;
+    
+}
+img{
+    border: 2px white solid;
+    border-radius: 50%;
+}
+.text-margin,.text-margin-h4{
+    margin: 1px auto;
+    text-align: center;
+    float: right;
+}
+.text-margin-para{
+    margin: 1px auto;
+}
+.text-margin-h4{
+    display: block;
+}
+#div-ref-right{
+    width:35%;
+    text-align: justify;
+    float: right;
+    box-sizing: border-box;
+    padding: 10px;
+    
+}
+#div-ref-left{
+    width:35%;
+    text-align: justify;
+    float: left;
+    box-sizing: border-box;
+    padding: 10px;
+    
+}
+footer{
+    background-color: black;
+    margin: 0;
+    padding: 0%;
+}
+
+#links{
+    padding: 30px;
+    margin: 0px auto;
+    text-align: center;  
+    box-sizing: border-box;
+    width: 100%
+}
+#links a{
+    color: pink;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 5px;
+}
+#links a:hover{
+    color: blue;
+
+}
+#copyright p{
+    color:aliceblue;
+    font-family:'Courier New', Courier, monospace;
+    font-size: xx-small;
+    text-align: center;
+    margin-top: 10px;
+    padding-bottom: 5px;
+}
+
+.number{
+    display: inline;
+}
